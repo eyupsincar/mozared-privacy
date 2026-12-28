@@ -119,6 +119,13 @@
     <h2>6. Saklama, Güvenlik ve Silme</h2>
     <p>Bulut kaydını açmadıysanız Mozared oyun ilerlemenizi bir sunucuda saklamaz; açtıysanız kaydınız siz silene kadar tutulur (bölüm 3h). Gönderdiğiniz geri bildirim mesajları ve anket yanıtları en fazla 24 ay saklanır (bölüm 3e ve 3g). Yerel verileri uygulama içindeki sıfırlama seçeneğiyle, işletim sisteminin uygulama verilerini temizleme özelliğiyle veya uygulamayı kaldırarak silebilirsiniz; bu işlemler bulut kaydınızı silmez, onu oyundaki Ayarlar → Bulut kaydı bölümünden silmeniz gerekir. Cihazınızın kendi yedekleme özelliği (Google ya da iCloud yedeği) açıksa oyun kaydınız kendi hesabınızdaki yedeğe girebilir; bu yedeğe Mozared erişemez. Reklam sağlayıcılarının ve GameAnalytics'in saklama ve güvenlik uygulamaları kendi politikalarına tabidir.</p>
 
+    <h2 id="veri-silme">6a. Verilerimi Nasıl Silerim? (Garage to Orbit, Mozared)</h2>
+    <ul>
+      <li><strong>Oyunun içinden:</strong> Ayarlar → Bulut kaydı → "Bulut kaydını sil". Buluttaki oyun kaydınız, satın aldığınız ürünlerin listesi ve kurtarma e-posta adresiniz birlikte silinir.</li>
+      <li><strong>E-postayla:</strong> <a href="mailto:info@mozared.com">info@mozared.com</a> adresine "Garage to Orbit veri silme" konusuyla yazın. Bulut kaydınızın, geri bildirimlerinizin ya da anketinizin silinmesini isteyebilirsiniz; kayıtlarınızı bulabilmemiz için oyunda yazdığınız e-posta adresinden gönderin.</li>
+      <li><strong>Cihazınızdaki veriler:</strong> uygulamayı kaldırınca ya da uygulama verilerini temizleyince silinir.</li>
+    </ul>
+
     <h2>7. Kullanıcı Hakları</h2>
     <p><strong>Tüm kullanıcılar:</strong></p>
     <ul>
@@ -228,6 +235,13 @@
     <h2>6. Retention, Security, and Deletion</h2>
     <p>If you have not turned on cloud save, Mozared does not store your gameplay progress on a server; if you have, your save is kept until you delete it (section 3h). Feedback messages and survey answers you send are kept for at most 24 months (sections 3e and 3g). You can delete local data through an in-app reset option, your operating system's app-data controls, or by uninstalling the App; this does not delete your cloud save, which you need to delete in the game under Settings → Cloud save. If your device's own backup feature (Google or iCloud backup) is on, your game save may be included in the backup in your own account; Mozared cannot access that backup. Advertising providers and GameAnalytics apply their own retention and security policies.</p>
 
+    <h2 id="data-deletion">6a. How Do I Delete My Data? (Garage to Orbit, Mozared)</h2>
+    <ul>
+      <li><strong>In the game:</strong> Settings → Cloud save → "Delete cloud save". Your cloud save, the list of products you bought, and your recovery email address are deleted together.</li>
+      <li><strong>By email:</strong> write to <a href="mailto:info@mozared.com">info@mozared.com</a> with the subject "Garage to Orbit data deletion". You can ask us to delete your cloud save, your feedback, or your survey; please write from the email address you entered in the game so that we can find your records.</li>
+      <li><strong>Data on your device:</strong> is deleted when you uninstall the App or clear its data.</li>
+    </ul>
+
     <h2>7. User Rights</h2>
     <p><strong>All users:</strong></p>
     <ul>
@@ -257,6 +271,7 @@ function show(lang){
   document.getElementById(lang).classList.add('active');
   document.getElementById('btn-'+lang).classList.add('active');
 }
+if(location.hash==='#data-deletion'){show('en');document.getElementById('data-deletion').scrollIntoView();}
 </script>
 </body>
 </html>
