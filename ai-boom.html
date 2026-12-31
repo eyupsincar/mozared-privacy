@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Garage to Orbit — Gizlilik Politikası / Privacy Policy</title>
+<title>Garage to Orbit — Privacy Policy / Gizlilik Politikası</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.75;color:#e0e0e0;background:#0f1117;padding:2.5rem 1rem}
@@ -11,16 +11,19 @@
   h1{font-size:1.6rem;margin-bottom:.3rem;color:#fff}
   h2{font-size:1.15rem;margin-top:2.2rem;margin-bottom:.5rem;color:#a8b4ff;border-bottom:1px solid #1e2233;padding-bottom:.3rem}
   p,li{font-size:.95rem;margin-bottom:.6rem}
-  ul{padding-left:1.5rem;margin-bottom:.8rem}
+  ul{padding-inline-start:1.5rem;margin-bottom:.8rem}
   .date{font-size:.85rem;color:#888;margin-bottom:2rem}
   a{color:#7b9aff}
   table{width:100%;border-collapse:collapse;margin:.8rem 0 1.2rem}
-  th,td{border:1px solid #2a2f47;padding:.5rem .7rem;font-size:.9rem;text-align:left}
+  th,td{border:1px solid #2a2f47;padding:.5rem .7rem;font-size:.9rem;text-align:start}
   th{background:#1e2233;color:#a8b4ff}
   td{background:#151822}
-  .lang-toggle{text-align:right;margin-bottom:1rem}
-  .lang-toggle button{background:#1e2233;border:1px solid #333;color:#aaa;padding:.4rem 1rem;border-radius:6px;cursor:pointer;font-size:.85rem}
-  .lang-toggle button:hover,.lang-toggle button.active{color:#fff;border-color:#7b9aff}
+  .lang-toggle{text-align:end;margin-bottom:1rem}
+  .lang-toggle select{background:#1e2233;border:1px solid #7b9aff;color:#fff;padding:.5rem .8rem;border-radius:6px;font-size:1rem;max-width:100%}
+  .note{color:#888;font-size:.85rem}
+  [dir=rtl]{text-align:right}
+  p,li,h1,h2{overflow-wrap:break-word}
+  th,td{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
   .section{display:none}
   .section.active{display:block}
 </style>
@@ -28,128 +31,44 @@
 <body>
 <div class="container">
   <div class="lang-toggle">
-    <button id="btn-tr" class="active" onclick="show('tr')">Türkçe</button>
-    <button id="btn-en" onclick="show('en')">English</button>
+    <select id="dil" aria-label="Language">
+      <option value="tr" lang="tr">Türkçe</option>
+      <option value="en" lang="en">English</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="es" lang="es">Español</option>
+      <option value="fr" lang="fr">Français</option>
+      <option value="it" lang="it">Italiano</option>
+      <option value="pt" lang="pt">Português</option>
+      <option value="id" lang="id">Bahasa Indonesia</option>
+      <option value="ru" lang="ru">Русский</option>
+      <option value="ja" lang="ja">日本語</option>
+      <option value="ko" lang="ko">한국어</option>
+      <option value="zh" lang="zh">简体中文</option>
+      <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+      <option value="ar" lang="ar">العربية</option>
+      <option value="ca" lang="ca">Català</option>
+      <option value="cs" lang="cs">Čeština</option>
+      <option value="da" lang="da">Dansk</option>
+      <option value="el" lang="el">Ελληνικά</option>
+      <option value="fi" lang="fi">Suomi</option>
+      <option value="he" lang="he">עברית</option>
+      <option value="hi" lang="hi">हिन्दी</option>
+      <option value="hr" lang="hr">Hrvatski</option>
+      <option value="hu" lang="hu">Magyar</option>
+      <option value="ms" lang="ms">Bahasa Melayu</option>
+      <option value="nb" lang="nb">Norsk</option>
+      <option value="nl" lang="nl">Nederlands</option>
+      <option value="pl" lang="pl">Polski</option>
+      <option value="ro" lang="ro">Română</option>
+      <option value="sk" lang="sk">Slovenčina</option>
+      <option value="sv" lang="sv">Svenska</option>
+      <option value="th" lang="th">ไทย</option>
+      <option value="uk" lang="uk">Українська</option>
+      <option value="vi" lang="vi">Tiếng Việt</option>
+    </select>
   </div>
 
-  <div id="tr" class="section active">
-    <h1>Garage to Orbit — Gizlilik Politikası</h1>
-    <p class="date">Yürürlük tarihi: 27 Ekim 2026 &nbsp;|&nbsp; Son güncelleme: 29 Aralık 2026</p>
-    <p>Bu gizlilik politikası, <strong>Garage to Orbit</strong> ("Uygulama") mobil oyununu kullanan kişilerin verilerinin nasıl işlendiğini açıklar. Garajdaki tek bir ekran kartından başlayıp yörüngedeki bir istasyona kadar kendi yapay zekâ şirketinizi büyüttüğünüz bir idle tycoon oyunu.</p>
-
-    <h2>1. Veri Sorumlusu</h2>
-    <p><strong>Mozared</strong><br>E-posta: <a href="mailto:info@mozared.com">info@mozared.com</a></p>
-
-    <h2>2. Doğrudan Topladığımız Veriler</h2>
-    <p>Uygulama hesap oluşturmanızı ya da giriş yapmanızı istemez; oyunu oynamak için ad, e-posta adresi gibi kişisel bilgiler girmeniz gerekmez. Yalnızca geri bildirim formunu ya da kısa anketi göndermek veya bulut kaydını açmak isterseniz e-posta adresinizi yazmanız gerekir (bölüm 3e, 3g ve 3h); bunları kullanıp kullanmamak sizin tercihinizdir. Oyun ilerlemesi (şirket, çalışanlar, bölümler, para) cihazınızın yerel depolama alanında tutulur ve siz bulut kaydını açmadıkça Mozared'e gönderilmez. Ses, titreşim ve dil gibi ayarlar yalnızca cihazınızda kalır. Oyun istatistikleri ve hata raporları için 3b bölümüne bakın.</p>
-
-    <h2>3. Üçüncü Taraf Hizmetleri Aracılığıyla İşlenen Veriler</h2>
-    <p>Uygulama banner, geçiş ve ödüllü reklamlar sunmak için <strong>Unity LevelPlay</strong> (Unity Technologies; eski adı ironSource) reklam aracılık hizmetini kullanır. Reklamlar LevelPlay üzerinden <strong>Unity Ads</strong>, <strong>ironSource Ads</strong>, <strong>Meta Audience Network</strong> (Meta Platforms), <strong>Liftoff Monetize</strong> (Vungle), <strong>Pangle</strong> (Bytedance) ve <strong>Mintegral</strong> ağlarından gelir; her reklam gösteriminde hangi ağın reklamı göstereceğine LevelPlay karar verir; bazı sürümlerde bunun yerine <strong>Google AdMob</strong> kullanılabilir. Reklam sağlayıcısı ve reklam ortakları aşağıdaki verileri kendi politikaları kapsamında işleyebilir:</p>
-    <table>
-      <tr><th>Veri Türü</th><th>Amaç</th></tr>
-      <tr><td>Reklam kimliği (Android AAID veya izin verilmişse iOS IDFA) ve uygulama grubu kimlikleri (Android App Set ID, iOS IDFV)</td><td>Reklam sunumu, kişiselleştirme, ölçümleme ve sıklık kontrolü</td></tr>
-      <tr><td>IP adresi ve yaklaşık konum</td><td>Bölgesel reklam sunumu ve dolandırıcılık tespiti</td></tr>
-      <tr><td>Cihaz, işletim sistemi, ekran ve dil bilgileri</td><td>Uyumluluk ve uygun reklam biçiminin seçilmesi</td></tr>
-      <tr><td>Reklam gösterimleri ve etkileşimleri</td><td>Performans ölçümü ve sıklık kontrolü</td></tr>
-    </table>
-    <p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Gizlilik Politikası</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Oyuncu ve Uygulama Kullanıcısı Gizlilik Politikası</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> · <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob ve veri kullanımı</a> · <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Gizlilik Politikası</a> · <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Liftoff Gizlilik Politikası</a> · <a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank" rel="noopener noreferrer">Pangle Gizlilik Politikası</a> · <a href="https://www.mintegral.com/en/privacy/" target="_blank" rel="noopener noreferrer">Mintegral Gizlilik Politikası</a></p>
-
-    <h2>3a. Uygulama İçi Satın Alma</h2>
-    <p>Uygulama, reklamları kaldıran satın almalar ile oyun içi paket, araba ve görünüm gibi tek seferlik ürünler sunabilir (kullanılabildiği platformlarda). Ödeme tamamen <strong>Apple App Store</strong> veya <strong>Google Play</strong> tarafından alınır ve işlenir; Mozared kart veya ödeme bilgilerinizi görmez ve saklamaz. Satın alma durumu mağaza tarafından doğrulanır ve cihazınızda tutulur. Kısa anketi gönderirseniz ya da bulut kaydını açarsanız satın aldığınız ürünlerin adları da kaydedilir (bölüm 3g ve 3h). Satın alımlarınızı uygulamanın Ayarlar bölümündeki "Satın alımları geri yükle" seçeneğiyle geri yükleyebilirsiniz.</p>
-    <p><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Gizlilik Politikası</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></p>
-
-    <h2>3b. Oyun İstatistikleri ve Hata Raporları (GameAnalytics)</h2>
-    <p>Oyunu geliştirmek için (hangi bölümlerin oynandığını, oyuncuların nerede zorlandığını ve hangi hataların oluştuğunu anlamak) Uygulama <strong>GameAnalytics</strong> ölçüm hizmetini kullanır. Gönderilen bilgiler: ilk açılış ve açılış hikâyesinin izlendiği ya da atlandığı; tamamlanan görevler, bölüm geçişleri ve ulaşılan oyun sonu (o ana kadar oynanan süreyle); oturum başlangıcı, bitişi ve süresi; ödüllü reklamın oyunun hangi yerinden istendiği, gösterilip gösterilmediği ve sonuna kadar izlenip izlenmediği, ödüllü reklam teklifinin oyunun hangi yerinde göründüğü, geçiş reklamı gösterimleri; "Reklamları kaldır" ekranının açıldığı, satın almanın başlatıldığı ve sonucu; oyuna dönüşte ve günlük ödülde yapılan seçim, oyun sonunda seçilen yol, oyun içi mali sıkıntılar (iflas, kredi, elektrik kesintisi), değerlendirme penceresinin istenip istenmediği; oyunun kare hızı ve ısınma kademesi; oyunda oluşan teknik hatalar (hata iletisi, dosya adı ve satır); bildirim izninin verilip verilmediği ve oyunun hangi hatırlatma bildirimine dokunularak ya da hangi hatırlatmanın saatinden ne kadar sonra açıldığı (bölüm 3c); görev adımlarının tamamlanması ve bir adımda takılınan süre, oyunun yeni bölümlerinin ilk açılışı (özellik keşfi) ve "Yeni sürüm var" satırının gösterilip dokunulması.</p>
-    <p>Bu olaylarla birlikte GameAnalytics SDK'sının uygulama içinde ürettiği rastgele bir kurulum kimliği, cihaz modeli, işletim sistemi sürümü, bağlantı türü ve uygulama sürümü gönderilir; GameAnalytics IP adresinden ülkeyi belirler. Reklam kimliği (IDFA/AAID) ve cihaz kimliği gönderilmez; adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez. Bu veriler sizi tanımak ya da reklam hedeflemek için kullanılmaz ve başka uygulama veya şirketlerin verileriyle birleştirilmez. Kurulum kimliği cihazınızda tutulur; uygulamayı kaldırdığınızda ya da uygulama verilerini temizlediğinizde silinir.</p>
-    <p>Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz ve olay gönderilmez. Bölge, cihazın saat dilimine ve reklam sağlayıcısının bildirdiği ülke koduna göre belirlenir; bölge oyun açıkken öğrenilirse gönderim o anda durur.</p>
-    <p><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer">GameAnalytics Gizlilik Politikası</a></p>
-
-    <h2>3d. Reklam Gösterimleri ve Kampanya Ölçümü (Google Analytics for Firebase)</h2>
-    <p>Uygulama, oyundaki reklam gösterimlerini saymak ve Google Ads'teki tanıtım kampanyalarımızın hangi oyuncuları getirdiğini ölçmek için Google'ın <strong>Google Analytics for Firebase</strong> hizmetini kullanır. Gönderilen bilgiler: oyunda gösterilen her reklamın türü (banner, geçiş, ödüllü), reklam ağı ve reklam sağlayıcısının o gösterim için bildirdiği tahmini gelir; ödüllü reklamın sonuna kadar izlenip izlenmediği; ilk açılış, oturum başlangıcı ve oyunda geçirilen süre. Bunlarla birlikte Firebase'in ürettiği rastgele bir uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, uygulama sürümü ve IP adresinden belirlenen ülke/bölge gönderilir. Android'de, tanıtım kampanyalarının ölçümü için cihazın reklam kimliği (AAID) de kullanılabilir; bunu cihaz ayarlarından sıfırlayabilir ya da kapatabilirsiniz. iOS'ta Firebase reklam kimliği (IDFA) okumaz.</p>
-    <p>Bu veriler Google Ads hesabımızla paylaşılır ve tanıtım kampanyalarımızın etkisini ölçmek ve daha ilgili oyunculara ulaşmak için kullanılır. Adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez. Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz (bölüm 3b'deki bölge kuralı).</p>
-    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> · <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase ve gizlilik</a></p>
-
-    <h2>3c. Bildirimler</h2>
-    <p>İzin verirseniz Uygulama, siz oyunda yokken oyunla ilgili kısa hatırlatmalar gösterir (örneğin oyundaki kasanın dolduğu ya da sıradaki görevin hazır olduğu); günde en fazla dört tane, gece hiç; oyuna dönmezseniz giderek seyrekleşir ve bir ay içinde biter. Bu bildirimler cihazınızda, cihazın kendi bildirim sistemiyle planlanır: sunucu ya da anlık bildirim (push) hizmeti kullanılmaz, bildirim jetonu oluşturulmaz ve bildirim için hiçbir veri cihazınızdan gönderilmez. Bildirimleri oyundaki Ayarlar → Oyun ayarları bölümünden ya da telefonunuzun ayarlarından istediğiniz zaman kapatabilirsiniz. Bildirimler reklam ya da satın alma çağrısı içermez.</p>
-    <p><strong>Yeni sürüm denetimi.</strong> Bildirimlere izin verdiyseniz Uygulama, cihazın arka plan görev sistemiyle ara sıra (işletim sisteminin uygun gördüğü zamanlarda, genellikle birkaç saatte bir) mağazadaki güncel sürüm numarasını okur: iOS'ta Apple'ın herkese açık App Store arama adresinden, Android'de bu sitedeki küçük bir sürüm dosyasından. Daha yeni bir sürüm varsa ya da yeni sürüm cihazınıza yüklendiyse ve oyunu bir süredir açmadıysanız tek bir "yeni sürüm" bildirimi gösterilir (yukarıdaki günlük sınır ve gece kuralı geçerlidir). Bu denetimde cihazınızdan hiçbir kişisel veri, kimlik ya da oyun verisi gönderilmez; yalnızca sürüm numarası okunur. Bildirimleri kapatırsanız denetim de yapılmaz.</p>
-
-    <h2>3e. Geri Bildirim Formu</h2>
-    <p>Oyundaki Ayarlar → "Geri bildirim gönder" ekranından (ya da oyun takıldıktan sonra çıkan "Bize anlat" bildiriminden) bize mesaj gönderebilirsiniz. Gönderdiğinizde şunlar iletilir: yazdığınız mesaj, seçtiğiniz tür (hata, donma/yavaşlık, öneri, diğer) ve e-posta adresiniz (form, e-posta adresi yazılmadan gönderilemez). Sorunu bulmamıza yardım etmesi için, göndermeden önce formda görebileceğiniz teknik bilgiler de eklenir: uygulama sürümü, platform, işletim sistemi ve sürümü, cihaz modeli, ekran boyutu, bellek ve işlemci bilgisi, oyun dili, oyundaki bölüm ve görev, grafik ayarı, kare hızı, oyunda oluşan son teknik hatalar ve takılmalar. Adınız, reklam kimliğiniz ya da cihaz kimliğiniz gönderilmez. Siz göndermedikçe hiçbir şey iletilmez; internet yoksa mesaj cihazınızda bekletilir ve bağlantı gelince gönderilir.</p>
-    <p>Mesajlar <strong>Google Firebase (Cloud Firestore)</strong> üzerinde, Avrupa Birliği'ndeki sunucularda, yalnızca Mozared'in erişebildiği bir veritabanında saklanır. Yalnızca destek vermek ve oyunu iyileştirmek için kullanılır; e-posta adresinizi yalnızca size yanıt vermek için kullanırız. Mesajlar en fazla 24 ay saklanır ve sonra silinir. Mesajınızın daha önce silinmesini <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden isteyebilirsiniz.</p>
-
-    <h2>3f. Tanıtım Kampanyası Ölçümü (Meta)</h2>
-    <p>Uygulama, Meta'daki (Facebook, Instagram, Messenger, Threads, WhatsApp ve Audience Network) tanıtım kampanyalarımızın hangi oyuncuları getirdiğini ölçmek için <strong>Meta (Facebook) SDK</strong>'sının yalnız temel bölümünü kullanır; Facebook ile giriş ya da paylaşım özelliği yoktur. SDK oyun açıldıktan birkaç saniye sonra başlar ve Meta'ya şunları gönderir: uygulamanın yüklendiği ve açıldığı, oturumların başlangıcı ve süresi, Meta'nın otomatik olarak kaydettiği uygulama olayları (örneğin "Reklamları kaldır" satın alması yapılırsa satın alma ve tutarı). Bunlarla birlikte cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil ve saat dilimi, IP adresi, SDK'nın ürettiği rastgele bir kimlik ve cihazın reklam kimliği gönderilir: Android'de reklam kimliği (AAID) ve Google Play yükleme yönlendirme bilgisi; iOS'ta reklam kimliği (IDFA) yalnızca "Uygulamanın İzlemesine İzin Ver" sorusuna izin verdiyseniz. Adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez; oyunun içindeki ilerlemeniz gönderilmez.</p>
-    <p>Meta bu verileri kendi politikası kapsamında, reklamlarımızın etkisini ölçmek ve reklamlarımızı oyunla ilgilenebilecek kişilere göstermek için kullanır ve Meta'daki hesabınızla ilişkilendirebilir. Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz (cihazın saat dilimine göre; bölüm 3b'deki bölge kuralı). Reklam kimliğini cihaz ayarlarından sıfırlayabilir ya da kapatabilir, iOS'ta izlemeye izin vermeyebilirsiniz.</p>
-    <p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Gizlilik Politikası</a></p>
-
-    <h2>3g. Kısa Anket</h2>
-    <p>Oyun, bir süre oynadıktan sonra sizi isteğe bağlı kısa bir ankete davet edebilir; ankete Geri bildirim ekranından da ulaşabilirsiniz. Gönderdiğinizde şunlar kaydedilir: oyuna verdiğiniz puan, sizi rahatsız eden konular, yazdıysanız kısa yorumunuz; uygulamada satın aldığınız ürünler; uygulama sürümü, oyun dili, platform (iOS ya da Android), oyundaki bölüm ve gün, oynama süresi ve gönderme zamanı. Cihaz ya da reklam kimliğiniz kaydedilmez. Anket, e-posta adresinizi yazıp onay kutusunu işaretlemeden gönderilemez; oyun içi hediye anketi gönderene verilir. Anketi göndermezseniz oyunu aynı şekilde oynamaya devam edersiniz.</p>
-    <p>E-posta adresiniz, siz yazıp onay kutusunu işaretlediğinizde anketle birlikte kaydedilir; anket yalnızca 16 yaş ve üzeri oyuncular içindir. Bu adresi size oyunla ilgili yazmak için kullanırız (sorununuza yanıt, yenilikler, duyurular). E-posta adresinizle gönderdiğiniz anketten sonraki uygulama içi satın alımlarınızda aldığınız ürünün adı da anketinizle ilişkilendirilerek kaydedilir. Ödeme ve kart bilgileriniz bize ulaşmaz.</p>
-    <p>Anket yanıtları Google Firebase (Cloud Firestore) üzerinde, Avrupa Birliği'ndeki sunucularda, yalnızca Mozared'in erişebildiği bir veritabanında en fazla 24 ay saklanır; satılmaz ve reklam hedeflemede kullanılmaz. Onayınızı istediğiniz zaman geri alabilir, kaydınızın silinmesini <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden isteyebilirsiniz.</p>
-
-    <h2>3h. Bulut Kaydı (isteğe bağlı)</h2>
-    <p>Uygulamanın 1.20 ve sonraki sürümlerinde, oyununuzu telefon değiştirdiğinizde geri getirebilmek için Ayarlar → "Bulut kaydı" bölümünden bulut kaydını açabilirsiniz. Açmazsanız bu bölümdeki hiçbir bilgi gönderilmez ve oyun aynı şekilde çalışır. Açtığınızda size bir kayıt kodu verilir ve şunlar saklanır:</p>
-    <table>
-      <tr><th>Veri</th><th>Neden</th></tr>
-      <tr><td>Oyun ilerlemeniz (bölüm, gün, para, şirketiniz, ekibiniz ve oyunda yazdığınız adlar)</td><td>Oyununuzu başka bir cihazda ya da yeniden kurulumdan sonra geri getirmek</td></tr>
-      <tr><td>Uygulamada satın aldığınız ürünlerin adları</td><td>Destek ve satın alma sorunlarını çözmek; ayrı onay verdiyseniz size uygun ürünleri önermek</td></tr>
-      <tr><td>Kurtarma e-posta adresiniz (kod almak için gereklidir)</td><td>Kodunuzu kaybederseniz kaydınızı bulmak; ayrı onay verdiyseniz size yeni ürün ve fırsatları yazmak</td></tr>
-      <tr><td>Bu özellik için üretilen rastgele bir cihaz kimliği, uygulama sürümü, platform, oyun dili ve kayıt zamanı</td><td>Kaydın hangi cihazda sürdüğünü bilmek ve eski bir kaydın yenisinin üzerine yazılmasını önlemek</td></tr>
-    </table>
-    <p>Fiyat, sipariş numarası, ödeme ve kart bilgisi, mağaza hesabınız ya da reklam kimliğiniz bu kayda girmez. Kayıt, oyundan çıktığınızda arada bir ve "Şimdi kaydet" düğmesine bastığınızda güncellenir.</p>
-    <p><strong>Tanıtım e-postaları.</strong> E-posta ekranındaki onay kutusu baştan işaretsizdir ve kod almak için gerekmez; yalnızca 16 yaş ve üzeri oyuncular içindir. Kutuyu işaretlemezseniz adresinizi yalnızca kaydınızı kurtarmak için kullanırız. Onayınızı istediğiniz zaman Ayarlar → Bulut kaydı → "Değiştir" bölümünden ya da <a href="mailto:info@mozared.com">info@mozared.com</a> adresine yazarak geri alabilirsiniz.</p>
-    <p><strong>Kodunuzu koruyun.</strong> Kayıt kodunuzu bilen herkes oyun kaydınızı açabilir, değiştirebilir ya da silebilir; kodunuzu paylaşmayın. E-posta adresiniz kodla görüntülenemez. "Kodumu unuttum" ekranından gönderdiğiniz istek, yazdığınız adresle birlikte geri bildirim mesajı olarak kaydedilir (bölüm 3e).</p>
-    <p>Veriler Google Firebase (Cloud Firestore) üzerinde, Avrupa Birliği'ndeki sunucularda saklanır; satılmaz ve reklam hedeflemede kullanılmaz. Siz silene kadar tutulur; 24 ay boyunca hiç güncellenmeyen kayıtları silebiliriz. Ayarlar → Bulut kaydı → "Bulut kaydını sil" ile kaydınızı, ürün listesini ve e-posta adresinizi birlikte silebilirsiniz. Oyuna ulaşamıyorsanız silme isteğinizi <a href="mailto:info@mozared.com">info@mozared.com</a> adresine gönderebilirsiniz.</p>
-
-    <h2>4. Verilerin Kullanım Amaçları</h2>
-    <ul>
-      <li>Reklamların gösterilmesi ve gerekli onaya göre kişiselleştirilmesi</li>
-      <li>Reklam performansının ölçülmesi</li>
-      <li>Dolandırıcılık ve kötüye kullanımın önlenmesi</li>
-      <li>Uygulamanın teknik olarak çalışmasının sağlanması</li>
-      <li>Oyunun iyileştirilmesi ve hataların giderilmesi (oyun istatistikleri ve hata raporları, bölüm 3b)</li>
-      <li>Gönderdiğiniz geri bildirimlere yanıt verilmesi ve destek (bölüm 3e)</li>
-      <li>Anket yanıtlarıyla oyunun iyileştirilmesi ve onay verdiyseniz size oyunla ilgili yazılması (bölüm 3g)</li>
-      <li>Açtıysanız oyununuzun bulutta saklanması ve geri getirilmesi; ayrı onay verdiyseniz ürün ve fırsatların e-postayla bildirilmesi (bölüm 3h)</li>
-    </ul>
-
-    <h2>5. Verilerin Paylaşımı</h2>
-    <p>Mozared oyun verilerinizi satmaz. Bölüm 3b'deki oyun istatistikleri ve hata raporları, hizmet sağlayıcımız GameAnalytics'e yalnız Mozared adına işlenmek üzere gönderilir. Bölüm 3d'deki reklam gösterimi ve kampanya ölçümü verileri Google (Firebase ve Google Ads) ile paylaşılır. Bölüm 3f'deki kampanya ölçümü verileri Meta Platforms ile paylaşılır. Geri bildirim mesajları, anket yanıtları ve bulut kayıtları (bölüm 3e, 3g ve 3h), hizmet sağlayıcımız Google Firebase'de yalnız Mozared adına saklanır ve başka kimseyle paylaşılmaz. Reklam SDK'sı (Unity LevelPlay ya da AdMob) tarafından işlenen reklam verileri, ilgili sağlayıcı (Unity ya da Google) ve reklamı gösteren ağla (Unity Ads, ironSource Ads, Meta Audience Network, Liftoff Monetize, Pangle, Mintegral) o sağlayıcının politikaları kapsamında paylaşılabilir.</p>
-
-    <h2>6. Saklama, Güvenlik ve Silme</h2>
-    <p>Bulut kaydını açmadıysanız Mozared oyun ilerlemenizi bir sunucuda saklamaz; açtıysanız kaydınız siz silene kadar tutulur (bölüm 3h). Gönderdiğiniz geri bildirim mesajları ve anket yanıtları en fazla 24 ay saklanır (bölüm 3e ve 3g). Yerel verileri uygulama içindeki sıfırlama seçeneğiyle, işletim sisteminin uygulama verilerini temizleme özelliğiyle veya uygulamayı kaldırarak silebilirsiniz; bu işlemler bulut kaydınızı silmez, onu oyundaki Ayarlar → Bulut kaydı bölümünden silmeniz gerekir. Cihazınızın kendi yedekleme özelliği (Google ya da iCloud yedeği) açıksa oyun kaydınız kendi hesabınızdaki yedeğe girebilir; bu yedeğe Mozared erişemez. Reklam sağlayıcılarının ve GameAnalytics'in saklama ve güvenlik uygulamaları kendi politikalarına tabidir.</p>
-
-    <h2 id="veri-silme">6a. Verilerimi Nasıl Silerim? (Garage to Orbit, Mozared)</h2>
-    <ul>
-      <li><strong>Oyunun içinden:</strong> Ayarlar → Bulut kaydı → "Bulut kaydını sil". Buluttaki oyun kaydınız, satın aldığınız ürünlerin listesi ve kurtarma e-posta adresiniz birlikte silinir.</li>
-      <li><strong>E-postayla:</strong> <a href="mailto:info@mozared.com">info@mozared.com</a> adresine "Garage to Orbit veri silme" konusuyla yazın. Bulut kaydınızın, geri bildirimlerinizin ya da anketinizin silinmesini isteyebilirsiniz; kayıtlarınızı bulabilmemiz için oyunda yazdığınız e-posta adresinden gönderin.</li>
-      <li><strong>Cihazınızdaki veriler:</strong> uygulamayı kaldırınca ya da uygulama verilerini temizleyince silinir.</li>
-      <li><strong>Silinen ve saklanan veriler:</strong> isteğinizle bulut kaydı, kurtarma e-postası, geri bildirimler ve anket yanıtları silinir. İstekte bulunmazsanız geri bildirim ve anketler en çok 24 ay, bulut kaydı siz silene dek saklanır. Reklam, ölçüm ve mağaza sağlayıcılarının kendi topladığı veriler ile satın alma kayıtları onların saklama sürelerine bağlıdır (6. bölüm); bu veriler bizim veri tabanımızda durmaz, silinmesi için ilgili sağlayıcıya başvurabilirsiniz.</li>
-    </ul>
-
-    <h2>7. Kullanıcı Hakları</h2>
-    <p><strong>Tüm kullanıcılar:</strong></p>
-    <ul>
-      <li>Cihaz ayarlarından reklam kimliğinizi sıfırlayabilir ve reklam kişiselleştirme tercihlerinizi yönetebilirsiniz.</li>
-      <li>Uygulamayı kaldırarak cihazda tutulan oyun verilerini, Ayarlar → Bulut kaydı bölümünden buluttaki kaydınızı ve e-posta adresinizi silebilirsiniz.</li>
-    </ul>
-    <p><strong>Avrupa Birliği / AEA kullanıcıları (GDPR):</strong> Uygulanabildiği ölçüde erişim, düzeltme, silme, kısıtlama, itiraz ve veri taşınabilirliği haklarınızı kullanabilir; yerel veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
-    <p><strong>Türkiye'deki kullanıcılar (KVKK):</strong> 6698 sayılı Kanun'un 11. maddesindeki haklarınıza ilişkin taleplerinizi <a href="mailto:info@mozared.com">info@mozared.com</a> adresine iletebilirsiniz.</p>
-
-    <h2>8. Çocukların Gizliliği</h2>
-    <p>Uygulama özellikle 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel bilgi toplamaz. Bir çocuğun kişisel veri paylaştığını düşünüyorsanız <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden bizimle iletişime geçin.</p>
-
-    <h2>9. Reklam Tercihleri ve Onay</h2>
-    <p>Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılara Unity LevelPlay ile yalnızca kişiselleştirilmemiş reklam gösterilir: Uygulama, reklam SDK'sı başlamadan önce reklam sağlayıcısına kişiselleştirme onayı olmadığını bildirir. iOS'ta cihaz kimliğinizin (IDFA) kullanılması için App Tracking Transparency izni istenir; izin vermezseniz IDFA paylaşılmaz ve oyun aynı şekilde çalışır. AdMob kullanılan sürümlerde gerekli bölgelerde Google UMP (User Messaging Platform) aracılığıyla reklam onay ekranı gösterilebilir. Seçenekler cihazınızın gizlilik ve reklam ayarlarından da değiştirilebilir. ABD'de eyalet gizlilik yasaları kapsamındaki kullanıcılar dahil herkes, reklam kimliğini cihaz ayarlarından kapatarak (iOS'ta izleme iznini vermeyerek, Android'de reklam kimliğini silerek) reklam ağlarının bu kimliği kişiselleştirme için kullanmasını önleyebilir.</p>
-
-    <h2>10. Değişiklikler</h2>
-    <p>Bu politika gerektiğinde güncellenebilir. Güncel sürüm ve yürürlük tarihi bu sayfada yayımlanır.</p>
-
-    <h2>11. İletişim</h2>
-    <p>Gizlilikle ilgili soru, talep veya şikâyetleriniz için:<br><strong>Mozared</strong><br>E-posta: <a href="mailto:info@mozared.com">info@mozared.com</a></p>
-  </div>
-
-  <div id="en" class="section">
+  <div id="en" class="section active" lang="en">
     <h1>Garage to Orbit — Privacy Policy</h1>
     <p class="date">Effective date: October 27, 2026 &nbsp;|&nbsp; Last updated: December 29, 2026</p>
     <p>This privacy policy explains how data is handled when you use the <strong>Garage to Orbit</strong> mobile game ("App"). An idle tycoon game where you grow your own AI company from a single graphics card in a garage all the way to an orbital station.</p>
@@ -265,15 +184,155 @@
     <h2>11. Contact</h2>
     <p>For privacy questions, requests, or complaints:<br><strong>Mozared</strong><br>Email: <a href="mailto:info@mozared.com">info@mozared.com</a></p>
   </div>
+
+  <div id="tr" class="section" lang="tr">
+    <h1>Garage to Orbit — Gizlilik Politikası</h1>
+    <p class="date">Yürürlük tarihi: 27 Ekim 2026 &nbsp;|&nbsp; Son güncelleme: 29 Aralık 2026</p>
+    <p>Bu gizlilik politikası, <strong>Garage to Orbit</strong> ("Uygulama") mobil oyununu kullanan kişilerin verilerinin nasıl işlendiğini açıklar. Garajdaki tek bir ekran kartından başlayıp yörüngedeki bir istasyona kadar kendi yapay zekâ şirketinizi büyüttüğünüz bir idle tycoon oyunu.</p>
+
+    <h2>1. Veri Sorumlusu</h2>
+    <p><strong>Mozared</strong><br>E-posta: <a href="mailto:info@mozared.com">info@mozared.com</a></p>
+
+    <h2>2. Doğrudan Topladığımız Veriler</h2>
+    <p>Uygulama hesap oluşturmanızı ya da giriş yapmanızı istemez; oyunu oynamak için ad, e-posta adresi gibi kişisel bilgiler girmeniz gerekmez. Yalnızca geri bildirim formunu ya da kısa anketi göndermek veya bulut kaydını açmak isterseniz e-posta adresinizi yazmanız gerekir (bölüm 3e, 3g ve 3h); bunları kullanıp kullanmamak sizin tercihinizdir. Oyun ilerlemesi (şirket, çalışanlar, bölümler, para) cihazınızın yerel depolama alanında tutulur ve siz bulut kaydını açmadıkça Mozared'e gönderilmez. Ses, titreşim ve dil gibi ayarlar yalnızca cihazınızda kalır. Oyun istatistikleri ve hata raporları için 3b bölümüne bakın.</p>
+
+    <h2>3. Üçüncü Taraf Hizmetleri Aracılığıyla İşlenen Veriler</h2>
+    <p>Uygulama banner, geçiş ve ödüllü reklamlar sunmak için <strong>Unity LevelPlay</strong> (Unity Technologies; eski adı ironSource) reklam aracılık hizmetini kullanır. Reklamlar LevelPlay üzerinden <strong>Unity Ads</strong>, <strong>ironSource Ads</strong>, <strong>Meta Audience Network</strong> (Meta Platforms), <strong>Liftoff Monetize</strong> (Vungle), <strong>Pangle</strong> (Bytedance) ve <strong>Mintegral</strong> ağlarından gelir; her reklam gösteriminde hangi ağın reklamı göstereceğine LevelPlay karar verir; bazı sürümlerde bunun yerine <strong>Google AdMob</strong> kullanılabilir. Reklam sağlayıcısı ve reklam ortakları aşağıdaki verileri kendi politikaları kapsamında işleyebilir:</p>
+    <table>
+      <tr><th>Veri Türü</th><th>Amaç</th></tr>
+      <tr><td>Reklam kimliği (Android AAID veya izin verilmişse iOS IDFA) ve uygulama grubu kimlikleri (Android App Set ID, iOS IDFV)</td><td>Reklam sunumu, kişiselleştirme, ölçümleme ve sıklık kontrolü</td></tr>
+      <tr><td>IP adresi ve yaklaşık konum</td><td>Bölgesel reklam sunumu ve dolandırıcılık tespiti</td></tr>
+      <tr><td>Cihaz, işletim sistemi, ekran ve dil bilgileri</td><td>Uyumluluk ve uygun reklam biçiminin seçilmesi</td></tr>
+      <tr><td>Reklam gösterimleri ve etkileşimleri</td><td>Performans ölçümü ve sıklık kontrolü</td></tr>
+    </table>
+    <p><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Gizlilik Politikası</a> · <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Oyuncu ve Uygulama Kullanıcısı Gizlilik Politikası</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> · <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob ve veri kullanımı</a> · <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Gizlilik Politikası</a> · <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener noreferrer">Liftoff Gizlilik Politikası</a> · <a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank" rel="noopener noreferrer">Pangle Gizlilik Politikası</a> · <a href="https://www.mintegral.com/en/privacy/" target="_blank" rel="noopener noreferrer">Mintegral Gizlilik Politikası</a></p>
+
+    <h2>3a. Uygulama İçi Satın Alma</h2>
+    <p>Uygulama, reklamları kaldıran satın almalar ile oyun içi paket, araba ve görünüm gibi tek seferlik ürünler sunabilir (kullanılabildiği platformlarda). Ödeme tamamen <strong>Apple App Store</strong> veya <strong>Google Play</strong> tarafından alınır ve işlenir; Mozared kart veya ödeme bilgilerinizi görmez ve saklamaz. Satın alma durumu mağaza tarafından doğrulanır ve cihazınızda tutulur. Kısa anketi gönderirseniz ya da bulut kaydını açarsanız satın aldığınız ürünlerin adları da kaydedilir (bölüm 3g ve 3h). Satın alımlarınızı uygulamanın Ayarlar bölümündeki "Satın alımları geri yükle" seçeneğiyle geri yükleyebilirsiniz.</p>
+    <p><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Gizlilik Politikası</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a></p>
+
+    <h2>3b. Oyun İstatistikleri ve Hata Raporları (GameAnalytics)</h2>
+    <p>Oyunu geliştirmek için (hangi bölümlerin oynandığını, oyuncuların nerede zorlandığını ve hangi hataların oluştuğunu anlamak) Uygulama <strong>GameAnalytics</strong> ölçüm hizmetini kullanır. Gönderilen bilgiler: ilk açılış ve açılış hikâyesinin izlendiği ya da atlandığı; tamamlanan görevler, bölüm geçişleri ve ulaşılan oyun sonu (o ana kadar oynanan süreyle); oturum başlangıcı, bitişi ve süresi; ödüllü reklamın oyunun hangi yerinden istendiği, gösterilip gösterilmediği ve sonuna kadar izlenip izlenmediği, ödüllü reklam teklifinin oyunun hangi yerinde göründüğü, geçiş reklamı gösterimleri; "Reklamları kaldır" ekranının açıldığı, satın almanın başlatıldığı ve sonucu; oyuna dönüşte ve günlük ödülde yapılan seçim, oyun sonunda seçilen yol, oyun içi mali sıkıntılar (iflas, kredi, elektrik kesintisi), değerlendirme penceresinin istenip istenmediği; oyunun kare hızı ve ısınma kademesi; oyunda oluşan teknik hatalar (hata iletisi, dosya adı ve satır); bildirim izninin verilip verilmediği ve oyunun hangi hatırlatma bildirimine dokunularak ya da hangi hatırlatmanın saatinden ne kadar sonra açıldığı (bölüm 3c); görev adımlarının tamamlanması ve bir adımda takılınan süre, oyunun yeni bölümlerinin ilk açılışı (özellik keşfi) ve "Yeni sürüm var" satırının gösterilip dokunulması.</p>
+    <p>Bu olaylarla birlikte GameAnalytics SDK'sının uygulama içinde ürettiği rastgele bir kurulum kimliği, cihaz modeli, işletim sistemi sürümü, bağlantı türü ve uygulama sürümü gönderilir; GameAnalytics IP adresinden ülkeyi belirler. Reklam kimliği (IDFA/AAID) ve cihaz kimliği gönderilmez; adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez. Bu veriler sizi tanımak ya da reklam hedeflemek için kullanılmaz ve başka uygulama veya şirketlerin verileriyle birleştirilmez. Kurulum kimliği cihazınızda tutulur; uygulamayı kaldırdığınızda ya da uygulama verilerini temizlediğinizde silinir.</p>
+    <p>Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz ve olay gönderilmez. Bölge, cihazın saat dilimine ve reklam sağlayıcısının bildirdiği ülke koduna göre belirlenir; bölge oyun açıkken öğrenilirse gönderim o anda durur.</p>
+    <p><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer">GameAnalytics Gizlilik Politikası</a></p>
+
+    <h2>3d. Reklam Gösterimleri ve Kampanya Ölçümü (Google Analytics for Firebase)</h2>
+    <p>Uygulama, oyundaki reklam gösterimlerini saymak ve Google Ads'teki tanıtım kampanyalarımızın hangi oyuncuları getirdiğini ölçmek için Google'ın <strong>Google Analytics for Firebase</strong> hizmetini kullanır. Gönderilen bilgiler: oyunda gösterilen her reklamın türü (banner, geçiş, ödüllü), reklam ağı ve reklam sağlayıcısının o gösterim için bildirdiği tahmini gelir; ödüllü reklamın sonuna kadar izlenip izlenmediği; ilk açılış, oturum başlangıcı ve oyunda geçirilen süre. Bunlarla birlikte Firebase'in ürettiği rastgele bir uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, uygulama sürümü ve IP adresinden belirlenen ülke/bölge gönderilir. Android'de, tanıtım kampanyalarının ölçümü için cihazın reklam kimliği (AAID) de kullanılabilir; bunu cihaz ayarlarından sıfırlayabilir ya da kapatabilirsiniz. iOS'ta Firebase reklam kimliği (IDFA) okumaz.</p>
+    <p>Bu veriler Google Ads hesabımızla paylaşılır ve tanıtım kampanyalarımızın etkisini ölçmek ve daha ilgili oyunculara ulaşmak için kullanılır. Adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez. Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz (bölüm 3b'deki bölge kuralı).</p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> · <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase ve gizlilik</a></p>
+
+    <h2>3c. Bildirimler</h2>
+    <p>İzin verirseniz Uygulama, siz oyunda yokken oyunla ilgili kısa hatırlatmalar gösterir (örneğin oyundaki kasanın dolduğu ya da sıradaki görevin hazır olduğu); günde en fazla dört tane, gece hiç; oyuna dönmezseniz giderek seyrekleşir ve bir ay içinde biter. Bu bildirimler cihazınızda, cihazın kendi bildirim sistemiyle planlanır: sunucu ya da anlık bildirim (push) hizmeti kullanılmaz, bildirim jetonu oluşturulmaz ve bildirim için hiçbir veri cihazınızdan gönderilmez. Bildirimleri oyundaki Ayarlar → Oyun ayarları bölümünden ya da telefonunuzun ayarlarından istediğiniz zaman kapatabilirsiniz. Bildirimler reklam ya da satın alma çağrısı içermez.</p>
+    <p><strong>Yeni sürüm denetimi.</strong> Bildirimlere izin verdiyseniz Uygulama, cihazın arka plan görev sistemiyle ara sıra (işletim sisteminin uygun gördüğü zamanlarda, genellikle birkaç saatte bir) mağazadaki güncel sürüm numarasını okur: iOS'ta Apple'ın herkese açık App Store arama adresinden, Android'de bu sitedeki küçük bir sürüm dosyasından. Daha yeni bir sürüm varsa ya da yeni sürüm cihazınıza yüklendiyse ve oyunu bir süredir açmadıysanız tek bir "yeni sürüm" bildirimi gösterilir (yukarıdaki günlük sınır ve gece kuralı geçerlidir). Bu denetimde cihazınızdan hiçbir kişisel veri, kimlik ya da oyun verisi gönderilmez; yalnızca sürüm numarası okunur. Bildirimleri kapatırsanız denetim de yapılmaz.</p>
+
+    <h2>3e. Geri Bildirim Formu</h2>
+    <p>Oyundaki Ayarlar → "Geri bildirim gönder" ekranından (ya da oyun takıldıktan sonra çıkan "Bize anlat" bildiriminden) bize mesaj gönderebilirsiniz. Gönderdiğinizde şunlar iletilir: yazdığınız mesaj, seçtiğiniz tür (hata, donma/yavaşlık, öneri, diğer) ve e-posta adresiniz (form, e-posta adresi yazılmadan gönderilemez). Sorunu bulmamıza yardım etmesi için, göndermeden önce formda görebileceğiniz teknik bilgiler de eklenir: uygulama sürümü, platform, işletim sistemi ve sürümü, cihaz modeli, ekran boyutu, bellek ve işlemci bilgisi, oyun dili, oyundaki bölüm ve görev, grafik ayarı, kare hızı, oyunda oluşan son teknik hatalar ve takılmalar. Adınız, reklam kimliğiniz ya da cihaz kimliğiniz gönderilmez. Siz göndermedikçe hiçbir şey iletilmez; internet yoksa mesaj cihazınızda bekletilir ve bağlantı gelince gönderilir.</p>
+    <p>Mesajlar <strong>Google Firebase (Cloud Firestore)</strong> üzerinde, Avrupa Birliği'ndeki sunucularda, yalnızca Mozared'in erişebildiği bir veritabanında saklanır. Yalnızca destek vermek ve oyunu iyileştirmek için kullanılır; e-posta adresinizi yalnızca size yanıt vermek için kullanırız. Mesajlar en fazla 24 ay saklanır ve sonra silinir. Mesajınızın daha önce silinmesini <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden isteyebilirsiniz.</p>
+
+    <h2>3f. Tanıtım Kampanyası Ölçümü (Meta)</h2>
+    <p>Uygulama, Meta'daki (Facebook, Instagram, Messenger, Threads, WhatsApp ve Audience Network) tanıtım kampanyalarımızın hangi oyuncuları getirdiğini ölçmek için <strong>Meta (Facebook) SDK</strong>'sının yalnız temel bölümünü kullanır; Facebook ile giriş ya da paylaşım özelliği yoktur. SDK oyun açıldıktan birkaç saniye sonra başlar ve Meta'ya şunları gönderir: uygulamanın yüklendiği ve açıldığı, oturumların başlangıcı ve süresi, Meta'nın otomatik olarak kaydettiği uygulama olayları (örneğin "Reklamları kaldır" satın alması yapılırsa satın alma ve tutarı). Bunlarla birlikte cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil ve saat dilimi, IP adresi, SDK'nın ürettiği rastgele bir kimlik ve cihazın reklam kimliği gönderilir: Android'de reklam kimliği (AAID) ve Google Play yükleme yönlendirme bilgisi; iOS'ta reklam kimliği (IDFA) yalnızca "Uygulamanın İzlemesine İzin Ver" sorusuna izin verdiyseniz. Adınız, e-posta adresiniz ya da oyunda yazdığınız adlar gönderilmez; oyunun içindeki ilerlemeniz gönderilmez.</p>
+    <p>Meta bu verileri kendi politikası kapsamında, reklamlarımızın etkisini ölçmek ve reklamlarımızı oyunla ilgilenebilecek kişilere göstermek için kullanır ve Meta'daki hesabınızla ilişkilendirebilir. Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu ölçüm başlatılmaz (cihazın saat dilimine göre; bölüm 3b'deki bölge kuralı). Reklam kimliğini cihaz ayarlarından sıfırlayabilir ya da kapatabilir, iOS'ta izlemeye izin vermeyebilirsiniz.</p>
+    <p><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Gizlilik Politikası</a></p>
+
+    <h2>3g. Kısa Anket</h2>
+    <p>Oyun, bir süre oynadıktan sonra sizi isteğe bağlı kısa bir ankete davet edebilir; ankete Geri bildirim ekranından da ulaşabilirsiniz. Gönderdiğinizde şunlar kaydedilir: oyuna verdiğiniz puan, sizi rahatsız eden konular, yazdıysanız kısa yorumunuz; uygulamada satın aldığınız ürünler; uygulama sürümü, oyun dili, platform (iOS ya da Android), oyundaki bölüm ve gün, oynama süresi ve gönderme zamanı. Cihaz ya da reklam kimliğiniz kaydedilmez. Anket, e-posta adresinizi yazıp onay kutusunu işaretlemeden gönderilemez; oyun içi hediye anketi gönderene verilir. Anketi göndermezseniz oyunu aynı şekilde oynamaya devam edersiniz.</p>
+    <p>E-posta adresiniz, siz yazıp onay kutusunu işaretlediğinizde anketle birlikte kaydedilir; anket yalnızca 16 yaş ve üzeri oyuncular içindir. Bu adresi size oyunla ilgili yazmak için kullanırız (sorununuza yanıt, yenilikler, duyurular). E-posta adresinizle gönderdiğiniz anketten sonraki uygulama içi satın alımlarınızda aldığınız ürünün adı da anketinizle ilişkilendirilerek kaydedilir. Ödeme ve kart bilgileriniz bize ulaşmaz.</p>
+    <p>Anket yanıtları Google Firebase (Cloud Firestore) üzerinde, Avrupa Birliği'ndeki sunucularda, yalnızca Mozared'in erişebildiği bir veritabanında en fazla 24 ay saklanır; satılmaz ve reklam hedeflemede kullanılmaz. Onayınızı istediğiniz zaman geri alabilir, kaydınızın silinmesini <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden isteyebilirsiniz.</p>
+
+    <h2>3h. Bulut Kaydı (isteğe bağlı)</h2>
+    <p>Uygulamanın 1.20 ve sonraki sürümlerinde, oyununuzu telefon değiştirdiğinizde geri getirebilmek için Ayarlar → "Bulut kaydı" bölümünden bulut kaydını açabilirsiniz. Açmazsanız bu bölümdeki hiçbir bilgi gönderilmez ve oyun aynı şekilde çalışır. Açtığınızda size bir kayıt kodu verilir ve şunlar saklanır:</p>
+    <table>
+      <tr><th>Veri</th><th>Neden</th></tr>
+      <tr><td>Oyun ilerlemeniz (bölüm, gün, para, şirketiniz, ekibiniz ve oyunda yazdığınız adlar)</td><td>Oyununuzu başka bir cihazda ya da yeniden kurulumdan sonra geri getirmek</td></tr>
+      <tr><td>Uygulamada satın aldığınız ürünlerin adları</td><td>Destek ve satın alma sorunlarını çözmek; ayrı onay verdiyseniz size uygun ürünleri önermek</td></tr>
+      <tr><td>Kurtarma e-posta adresiniz (kod almak için gereklidir)</td><td>Kodunuzu kaybederseniz kaydınızı bulmak; ayrı onay verdiyseniz size yeni ürün ve fırsatları yazmak</td></tr>
+      <tr><td>Bu özellik için üretilen rastgele bir cihaz kimliği, uygulama sürümü, platform, oyun dili ve kayıt zamanı</td><td>Kaydın hangi cihazda sürdüğünü bilmek ve eski bir kaydın yenisinin üzerine yazılmasını önlemek</td></tr>
+    </table>
+    <p>Fiyat, sipariş numarası, ödeme ve kart bilgisi, mağaza hesabınız ya da reklam kimliğiniz bu kayda girmez. Kayıt, oyundan çıktığınızda arada bir ve "Şimdi kaydet" düğmesine bastığınızda güncellenir.</p>
+    <p><strong>Tanıtım e-postaları.</strong> E-posta ekranındaki onay kutusu baştan işaretsizdir ve kod almak için gerekmez; yalnızca 16 yaş ve üzeri oyuncular içindir. Kutuyu işaretlemezseniz adresinizi yalnızca kaydınızı kurtarmak için kullanırız. Onayınızı istediğiniz zaman Ayarlar → Bulut kaydı → "Değiştir" bölümünden ya da <a href="mailto:info@mozared.com">info@mozared.com</a> adresine yazarak geri alabilirsiniz.</p>
+    <p><strong>Kodunuzu koruyun.</strong> Kayıt kodunuzu bilen herkes oyun kaydınızı açabilir, değiştirebilir ya da silebilir; kodunuzu paylaşmayın. E-posta adresiniz kodla görüntülenemez. "Kodumu unuttum" ekranından gönderdiğiniz istek, yazdığınız adresle birlikte geri bildirim mesajı olarak kaydedilir (bölüm 3e).</p>
+    <p>Veriler Google Firebase (Cloud Firestore) üzerinde, Avrupa Birliği'ndeki sunucularda saklanır; satılmaz ve reklam hedeflemede kullanılmaz. Siz silene kadar tutulur; 24 ay boyunca hiç güncellenmeyen kayıtları silebiliriz. Ayarlar → Bulut kaydı → "Bulut kaydını sil" ile kaydınızı, ürün listesini ve e-posta adresinizi birlikte silebilirsiniz. Oyuna ulaşamıyorsanız silme isteğinizi <a href="mailto:info@mozared.com">info@mozared.com</a> adresine gönderebilirsiniz.</p>
+
+    <h2>4. Verilerin Kullanım Amaçları</h2>
+    <ul>
+      <li>Reklamların gösterilmesi ve gerekli onaya göre kişiselleştirilmesi</li>
+      <li>Reklam performansının ölçülmesi</li>
+      <li>Dolandırıcılık ve kötüye kullanımın önlenmesi</li>
+      <li>Uygulamanın teknik olarak çalışmasının sağlanması</li>
+      <li>Oyunun iyileştirilmesi ve hataların giderilmesi (oyun istatistikleri ve hata raporları, bölüm 3b)</li>
+      <li>Gönderdiğiniz geri bildirimlere yanıt verilmesi ve destek (bölüm 3e)</li>
+      <li>Anket yanıtlarıyla oyunun iyileştirilmesi ve onay verdiyseniz size oyunla ilgili yazılması (bölüm 3g)</li>
+      <li>Açtıysanız oyununuzun bulutta saklanması ve geri getirilmesi; ayrı onay verdiyseniz ürün ve fırsatların e-postayla bildirilmesi (bölüm 3h)</li>
+    </ul>
+
+    <h2>5. Verilerin Paylaşımı</h2>
+    <p>Mozared oyun verilerinizi satmaz. Bölüm 3b'deki oyun istatistikleri ve hata raporları, hizmet sağlayıcımız GameAnalytics'e yalnız Mozared adına işlenmek üzere gönderilir. Bölüm 3d'deki reklam gösterimi ve kampanya ölçümü verileri Google (Firebase ve Google Ads) ile paylaşılır. Bölüm 3f'deki kampanya ölçümü verileri Meta Platforms ile paylaşılır. Geri bildirim mesajları, anket yanıtları ve bulut kayıtları (bölüm 3e, 3g ve 3h), hizmet sağlayıcımız Google Firebase'de yalnız Mozared adına saklanır ve başka kimseyle paylaşılmaz. Reklam SDK'sı (Unity LevelPlay ya da AdMob) tarafından işlenen reklam verileri, ilgili sağlayıcı (Unity ya da Google) ve reklamı gösteren ağla (Unity Ads, ironSource Ads, Meta Audience Network, Liftoff Monetize, Pangle, Mintegral) o sağlayıcının politikaları kapsamında paylaşılabilir.</p>
+
+    <h2>6. Saklama, Güvenlik ve Silme</h2>
+    <p>Bulut kaydını açmadıysanız Mozared oyun ilerlemenizi bir sunucuda saklamaz; açtıysanız kaydınız siz silene kadar tutulur (bölüm 3h). Gönderdiğiniz geri bildirim mesajları ve anket yanıtları en fazla 24 ay saklanır (bölüm 3e ve 3g). Yerel verileri uygulama içindeki sıfırlama seçeneğiyle, işletim sisteminin uygulama verilerini temizleme özelliğiyle veya uygulamayı kaldırarak silebilirsiniz; bu işlemler bulut kaydınızı silmez, onu oyundaki Ayarlar → Bulut kaydı bölümünden silmeniz gerekir. Cihazınızın kendi yedekleme özelliği (Google ya da iCloud yedeği) açıksa oyun kaydınız kendi hesabınızdaki yedeğe girebilir; bu yedeğe Mozared erişemez. Reklam sağlayıcılarının ve GameAnalytics'in saklama ve güvenlik uygulamaları kendi politikalarına tabidir.</p>
+
+    <h2 id="veri-silme" data-del>6a. Verilerimi Nasıl Silerim? (Garage to Orbit, Mozared)</h2>
+    <ul>
+      <li><strong>Oyunun içinden:</strong> Ayarlar → Bulut kaydı → "Bulut kaydını sil". Buluttaki oyun kaydınız, satın aldığınız ürünlerin listesi ve kurtarma e-posta adresiniz birlikte silinir.</li>
+      <li><strong>E-postayla:</strong> <a href="mailto:info@mozared.com">info@mozared.com</a> adresine "Garage to Orbit veri silme" konusuyla yazın. Bulut kaydınızın, geri bildirimlerinizin ya da anketinizin silinmesini isteyebilirsiniz; kayıtlarınızı bulabilmemiz için oyunda yazdığınız e-posta adresinden gönderin.</li>
+      <li><strong>Cihazınızdaki veriler:</strong> uygulamayı kaldırınca ya da uygulama verilerini temizleyince silinir.</li>
+      <li><strong>Silinen ve saklanan veriler:</strong> isteğinizle bulut kaydı, kurtarma e-postası, geri bildirimler ve anket yanıtları silinir. İstekte bulunmazsanız geri bildirim ve anketler en çok 24 ay, bulut kaydı siz silene dek saklanır. Reklam, ölçüm ve mağaza sağlayıcılarının kendi topladığı veriler ile satın alma kayıtları onların saklama sürelerine bağlıdır (6. bölüm); bu veriler bizim veri tabanımızda durmaz, silinmesi için ilgili sağlayıcıya başvurabilirsiniz.</li>
+    </ul>
+
+    <h2>7. Kullanıcı Hakları</h2>
+    <p><strong>Tüm kullanıcılar:</strong></p>
+    <ul>
+      <li>Cihaz ayarlarından reklam kimliğinizi sıfırlayabilir ve reklam kişiselleştirme tercihlerinizi yönetebilirsiniz.</li>
+      <li>Uygulamayı kaldırarak cihazda tutulan oyun verilerini, Ayarlar → Bulut kaydı bölümünden buluttaki kaydınızı ve e-posta adresinizi silebilirsiniz.</li>
+    </ul>
+    <p><strong>Avrupa Birliği / AEA kullanıcıları (GDPR):</strong> Uygulanabildiği ölçüde erişim, düzeltme, silme, kısıtlama, itiraz ve veri taşınabilirliği haklarınızı kullanabilir; yerel veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+    <p><strong>Türkiye'deki kullanıcılar (KVKK):</strong> 6698 sayılı Kanun'un 11. maddesindeki haklarınıza ilişkin taleplerinizi <a href="mailto:info@mozared.com">info@mozared.com</a> adresine iletebilirsiniz.</p>
+
+    <h2>8. Çocukların Gizliliği</h2>
+    <p>Uygulama özellikle 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel bilgi toplamaz. Bir çocuğun kişisel veri paylaştığını düşünüyorsanız <a href="mailto:info@mozared.com">info@mozared.com</a> adresinden bizimle iletişime geçin.</p>
+
+    <h2>9. Reklam Tercihleri ve Onay</h2>
+    <p>Avrupa Birliği / AEA, Birleşik Krallık ve İsviçre'deki kullanıcılara Unity LevelPlay ile yalnızca kişiselleştirilmemiş reklam gösterilir: Uygulama, reklam SDK'sı başlamadan önce reklam sağlayıcısına kişiselleştirme onayı olmadığını bildirir. iOS'ta cihaz kimliğinizin (IDFA) kullanılması için App Tracking Transparency izni istenir; izin vermezseniz IDFA paylaşılmaz ve oyun aynı şekilde çalışır. AdMob kullanılan sürümlerde gerekli bölgelerde Google UMP (User Messaging Platform) aracılığıyla reklam onay ekranı gösterilebilir. Seçenekler cihazınızın gizlilik ve reklam ayarlarından da değiştirilebilir. ABD'de eyalet gizlilik yasaları kapsamındaki kullanıcılar dahil herkes, reklam kimliğini cihaz ayarlarından kapatarak (iOS'ta izleme iznini vermeyerek, Android'de reklam kimliğini silerek) reklam ağlarının bu kimliği kişiselleştirme için kullanmasını önleyebilir.</p>
+
+    <h2>10. Değişiklikler</h2>
+    <p>Bu politika gerektiğinde güncellenebilir. Güncel sürüm ve yürürlük tarihi bu sayfada yayımlanır.</p>
+
+    <h2>11. İletişim</h2>
+    <p>Gizlilikle ilgili soru, talep veya şikâyetleriniz için:<br><strong>Mozared</strong><br>E-posta: <a href="mailto:info@mozared.com">info@mozared.com</a></p>
+  </div>
+
+  <div id="diger" class="section"></div>
 </div>
 <script>
-function show(lang){
-  document.querySelectorAll('.section').forEach(function(section){section.classList.remove('active')});
-  document.querySelectorAll('.lang-toggle button').forEach(function(button){button.classList.remove('active')});
-  document.getElementById(lang).classList.add('active');
-  document.getElementById('btn-'+lang).classList.add('active');
-}
-if(location.hash==='#data-deletion'){show('en');document.getElementById('data-deletion').scrollIntoView();}
+(function(){
+  var sel=document.getElementById('dil'),box=document.getElementById('diger'),have={},son=0;
+  for(var i=0;i<sel.options.length;i++)have[sel.options[i].value]=1;
+  function norm(l){
+    l=String(l||'').toLowerCase().replace(/_/g,'-');var n=l.split('-')[0];
+    if(n==='zh')return /hant|tw|hk|mo/.test(l)?'zh-Hant':'zh';
+    if(n==='no'||n==='nn')n='nb';if(n==='iw')n='he';if(n==='in')n='id';
+    return have[n]?n:'';
+  }
+  function put(id,l){
+    ['en','tr','diger'].forEach(function(x){document.getElementById(x).classList.toggle('active',x===id)});
+    var h=document.documentElement;h.lang=l;h.dir=l==='ar'||l==='he'?'rtl':'ltr';box.lang=l;sel.value=l;
+    if(/^#(data-deletion|veri-silme)$/.test(location.hash)){var d=document.getElementById(id).querySelector('#data-deletion,[data-del]');if(d)d.scrollIntoView();}
+  }
+  function show(l){
+    var n=++son;
+    if(l==='en'||l==='tr'){put(l,l);return;}
+    fetch('ai-boom/gizlilik/'+l+'.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){if(n===son){box.innerHTML=t;put('diger',l);}}).catch(function(){if(n===son)put('en','en')});
+  }
+  sel.onchange=function(){
+    try{history.replaceState(null,'','?lang='+sel.value+location.hash)}catch(e){}
+    show(sel.value);
+  };
+  var m=/[?&]lang=([\w-]+)/.exec(location.search),l=m?norm(m[1]):'',L=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];
+  for(var j=0;!l&&j<L.length;j++)l=norm(L[j]);
+  if(!m&&location.hash==='#veri-silme')l='tr';
+  show(l||'en');
+})();
 </script>
 </body>
 </html>
